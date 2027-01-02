@@ -68,7 +68,8 @@ h1{font-size:clamp(2.1rem,5vw,3.6rem);line-height:1.12;margin:0 0 1.2rem;max-wid
 h2{font-size:clamp(1.65rem,3.3vw,2.45rem);line-height:1.2;margin:0 0 1rem;color:var(--navy2);letter-spacing:-.01em}
 .section-dark h2{color:#fff}
 .hero-lead{font-size:1.13rem;max-width:38em;color:#e3eef8;margin:0 0 2rem}
-.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap;margin-bottom:3.4rem}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap;margin-bottom:1.1rem}
+.hero-hook{display:inline-block;margin:0 0 2.2rem;padding:.55rem 1rem;background:rgba(255,122,26,.16);border:1px solid rgba(255,160,80,.65);border-radius:999px;color:#ffd9b8;font-weight:700;font-size:.98rem}
 .stats{display:grid;grid-template-columns:repeat(5,1fr);margin:0;background:rgba(7,28,51,.78);border-top:3px solid var(--orange);backdrop-filter:blur(4px)}
 .stats div{padding:1.15rem 1.3rem;border-right:1px solid rgba(159,199,232,.25)}
 .stats div:last-child{border-right:0}
@@ -284,6 +285,7 @@ h2{font-size:clamp(1.65rem,3.3vw,2.45rem);line-height:1.2;margin:0 0 1rem;color:
           <a class="btn btn-primary btn-lg" href="#contact" data-i18n="heroQuote">Send Drawing for Quote</a>
           <a class="btn btn-whatsapp btn-lg" href="https://wa.me/qr/SGXTVOPKSEKMA1?s=t" target="_blank" rel="noopener" data-i18n="heroWhatsApp">Chat on WhatsApp</a>
         </div>
+        <p class="hero-hook" data-i18n="heroHook">Quote within 12 hours · Small-batch &amp; sample orders welcome — send your drawing</p>
         <dl class="stats">
           <div><dt>40+</dt><dd data-i18n="statCentres">Machining centres</dd></div>
           <div><dt>60+</dt><dd data-i18n="statLathes">CNC lathes</dd></div>
@@ -544,6 +546,7 @@ const I18N = {
     heroEyebrow: "FACTORY-DIRECT · CNC MACHINING · PRECISION CASTING · NINGBO, CHINA",
     heroTitle: "Precision metal components, from casting to finished part.",
     heroLead: "We are the factory — not a trading company. No middleman: casting and machining in our own plant, quoted and produced directly for custom parts in stainless steel, alloy steel, carbon steel, aluminium and engineering plastics.",
+    heroHook: "Quote within 12 hours · Small-batch & sample orders welcome — send your drawing",
     heroQuote: "Send Drawing for Quote",
     statCentres: "Machining centres", statLathes: "CNC lathes", statLines: "Silica-sol casting lines",
     statInspection: "Inspection accuracy", statYearsUnit: " yrs", statEngineers: "Engineer experience",
@@ -645,6 +648,7 @@ const I18N = {
     heroEyebrow: "厂家直销 · CNC精密加工 · 精密铸造 · 中国宁波",
     heroTitle: "精密金属零部件，从铸造到成品一站完成。",
     heroLead: "我们是加工厂本身，不是贸易公司，没有中间商。铸造与机加工在自有工厂完成，直接报价、直接生产，承接不锈钢、合金钢、碳素钢、铝及工程塑料等材料的定制精密零件。",
+    heroHook: "12 小时内报价 · 可接小批量与样品单 — 发图纸即可",
     heroQuote: "发送图纸询价",
     statCentres: "加工中心", statLathes: "数控车床", statLines: "硅溶胶铸造线",
     statInspection: "检测精度可达", statYearsUnit: " 年", statEngineers: "工程师经验",
@@ -746,6 +750,7 @@ const I18N = {
     heroEyebrow: "DIRETO DA FÁBRICA · USINAGEM CNC · FUNDIÇÃO DE PRECISÃO · NINGBO, CHINA",
     heroTitle: "Componentes metálicos de precisão, da fundição à peça acabada.",
     heroLead: "Somos a fábrica — não uma empresa comercial. Sem intermediários: fundição e usinagem na nossa própria planta, com orçamento e produção diretos para peças sob medida em aço inoxidável, aço-liga, aço-carbono, alumínio e plásticos de engenharia.",
+    heroHook: "Orçamento em até 12 horas · Pequenos lotes e amostras bem-vindos — envie seu desenho",
     heroQuote: "Enviar desenho p/ orçamento",
     statCentres: "Centros de usinagem", statLathes: "Tornos CNC", statLines: "Linhas de fundição sílica-sol",
     statInspection: "Precisão de inspeção", statYearsUnit: " anos", statEngineers: "Experiência dos engenheiros",
@@ -847,6 +852,7 @@ const I18N = {
     heroEyebrow: "ОБРАБОТКА CNC · ТОЧНОЕ ЛИТЬЁ · НИНБО, КИТАЙ",
     heroTitle: "Точные металлические детали — от литья до готовой продукции.",
     heroLead: "Мы — сам завод, а не торговая компания. Без посредников: литьё и механическая обработка на собственном производстве, расчёт и изготовление напрямую. Детали по чертежам из нержавеющей, легированной и углеродистой стали, алюминия и инженерных пластиков.",
+    heroHook: "Расчёт в течение 12 часов · Малые партии и образцы приветствуются — отправьте чертёж",
     heroQuote: "Отправить чертёж на расчёт",
     statCentres: "Обрабатывающих центров", statLathes: "Токарных станков CNC", statLines: "Линий литья по выплавляемым моделям",
     statInspection: "Точность контроля", statYearsUnit: " лет", statEngineers: "Опыт инженеров",
@@ -948,6 +954,7 @@ const I18N = {
     heroEyebrow: "تشغيل CNC · صب دقيق · نينغبو، الصين",
     heroTitle: "مكونات معدنية دقيقة، من الصب إلى القطعة النهائية.",
     heroLead: "نحن المصنع نفسه، ولسنا شركة تجارية. بدون وسطاء: الصب والتشغيل في مصنعنا، والتسعير والإنتاج مباشرة لكم. قطع مخصصة من الستانلس ستيل وسبائك الصلب والصلب الكربوني والألمنيوم والبلاستيك الهندسي.",
+    heroHook: "عرض سعر خلال 12 ساعة · نرحب بالطلبات الصغيرة والعينات — أرسل الرسم",
     heroQuote: "أرسل الرسم لطلب السعر",
     statCentres: "مركز تشغيل", statLathes: "مخرطة CNC", statLines: "خط صب دقيق بالسيليكا سول",
     statInspection: "دقة الفحص", statYearsUnit: " سنة", statEngineers: "خبرة المهندسين",
